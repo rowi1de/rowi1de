@@ -1,5 +1,7 @@
 ## 👋 Hi, I'm Robert
 
+[![My 2026 GitHub Wrapped](https://git-wrapped.com/api/github/wrapped-card?username=rowi1de&theme=0)](https://git-wrapped.com/profiles/rowi1de)
+
 **Senior Platform Engineer** at [Easee](https://github.com/easee) ⚡️ — building scalable, cost-efficient and secure platforms and developer experience.
 
 ---
